@@ -1,0 +1,8 @@
+#configuracion exclusiva del equipo
+
+config/config.local.php
+
+#Archivos generados
+logs/
+temp/
+*.log
